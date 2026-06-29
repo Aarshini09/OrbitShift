@@ -1,0 +1,131 @@
+                 START
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Data Collection         │
+      └─────────────────────────┘
+        │
+        ├── Satellite Images
+        │      (Landsat, Sentinel)
+        │
+        ├── Weather Data
+        │      (Temperature, Humidity, Wind)
+        │
+        ├── Land Use / Land Cover
+        │
+        ├── Vegetation (NDVI)
+        │
+        ├── Water Bodies
+        │
+        └── Population & Building Data
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Data Preprocessing      │
+      └─────────────────────────┘
+        │
+        ├── Clean Data
+        ├── Handle Missing Values
+        ├── Resize Images
+        ├── Coordinate Alignment
+        ├── Feature Scaling
+        └── Merge All Layers
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Feature Engineering     │
+      └─────────────────────────┘
+        │
+        ├── NDVI
+        ├── LST
+        ├── Albedo
+        ├── Road Density
+        ├── Building Density
+        ├── Tree Cover
+        ├── Humidity
+        ├── Wind Speed
+        └── Distance from Water
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ AI/ML Model             │
+      └─────────────────────────┘
+        │
+        ├── Random Forest
+        ├── XGBoost
+        ├── LightGBM
+        └── CNN (Optional)
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Heat Hotspot Detection  │
+      └─────────────────────────┘
+        │
+        ├── Predict Surface Temperature
+        ├── Detect Hotspots
+        └── Generate Heat Map
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Explainable AI          │
+      └─────────────────────────┘
+        │
+        ├── SHAP
+        └── LIME
+                   │
+                   ▼
+      Example Output
+      -----------------------
+      Building Density ↑ 40%
+      Tree Cover ↓ 30%
+      Roads ↑ 18%
+      Water ↓ 12%
+      -----------------------
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Physics-Informed AI     │
+      └─────────────────────────┘
+        │
+        ├── More Trees → Cooling
+        ├── High Albedo → Less Heat
+        ├── Water Bodies → Cooling
+        └── Wind → Heat Dispersion
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Scenario Simulation     │
+      └─────────────────────────┘
+        │
+        ├── Add Trees
+        ├── Green Roofs
+        ├── Cool Roof Paint
+        ├── Water Bodies
+        └── Change Land Cover
+                   │
+                   ▼
+      AI Predicts New Temperature
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Recommendation Engine   │
+      └─────────────────────────┘
+        │
+        ├── Best Cooling Strategy
+        ├── Cost Estimation
+        ├── Expected Temperature Drop
+        └── Priority Ranking
+                   │
+                   ▼
+      ┌─────────────────────────┐
+      │ Dashboard               │
+      └─────────────────────────┘
+        │
+        ├── Interactive Heat Map
+        ├── Temperature Graphs
+        ├── Before/After Comparison
+        ├── Scenario Simulator
+        └── Download Report
+                   │
+                   ▼
+                 END
